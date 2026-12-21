@@ -1,0 +1,4 @@
+interface:
+  display_name: "美术工作台"
+  short_description: "按需求选择 Photoshop 改图、AI 生图或游戏 UI 拆图重建，支持组合交付"
+  default_prompt: "使用 $art-studio 根据我的目标选择合适的美术工具，保留原稿，按需交付分层 PSD、预览或切图。"
